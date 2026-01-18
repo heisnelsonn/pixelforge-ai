@@ -46,3 +46,11 @@ A short demo video is included showing:
 
 This repository contains the full source code used to run Stable Diffusion inference
 on decentralized GPU infrastructure.
+
+## Running the App
+
+1. Install dependencies:
+
+2. Run the application:
+
+GPU acceleration is automatically used when available.
